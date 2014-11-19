@@ -5,7 +5,7 @@ It's going to be horribly important to keep our code organised consistently.
 
 Whenever each of us sets off on the development of a new feature, the first thing we're likely to want to do is start poking around the existing body of code without getting completely disoriented.
 
-The proposal:
+### The proposal:
 
 Within the project directory we'll have four subdirectories: **src**, **gfx**, **font**, **sound**.
 
