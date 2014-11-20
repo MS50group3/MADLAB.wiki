@@ -15,4 +15,8 @@ Within the project directory we'll have four subdirectories: **src**, **gfx**, *
 The project directory also holds all out .o output files and makefile.
 
 ## Workflow
-**Feature Branch** workflow. 
+**Feature Branch** workflow. https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow/
+
+1. Clone the project to your computer (in this case, from the master branch)
+
+    git clone https://github.com/MS50group3/MADLAB.git
