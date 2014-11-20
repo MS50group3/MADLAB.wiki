@@ -19,4 +19,4 @@ The project directory also holds all out .o output files and makefile.
 
 1. Clone the project to your computer (in this case, from the master branch)
 
-      `git clone https://github.com/MS50group3/MADLAB.git`
+`git clone https://github.com/MS50group3/MADLAB.git`
