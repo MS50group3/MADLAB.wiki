@@ -23,7 +23,7 @@ The project directory also holds all out .o output files and makefile.
 
 The main repository will be cloned to whatever directory you're currently accessing at the time via the command line, for that reason I'd recommend creating a designated Git folder somewhere and cloning any and all repositories into it to keep things simple.
 
-2. To check what's going on with your cloned repo at any time just run:
+To check what's going on with your cloned repo at any time just run:
 
     `git status`
 
