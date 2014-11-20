@@ -16,6 +16,7 @@ The project directory also holds all out .o output files and makefile.
 
 ## Workflow / Git Crash Course
 **Feature Branch** workflow. https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow/
+
 (Really good) Git documentation: http://git-scm.com/doc
 
 ### Clone it
