@@ -14,8 +14,9 @@ Within the project directory we'll have four subdirectories: **src**, **gfx**, *
 
 The project directory also holds all out .o output files and makefile.
 
-## Workflow
+## Workflow / Git Crash Course
 **Feature Branch** workflow. https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow/
+(Really good) Git documentation: http://git-scm.com/doc
 
 ### Clone it
 Clone the project to your computer (in this case, from the master branch). 
