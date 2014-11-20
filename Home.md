@@ -17,7 +17,7 @@ The project directory also holds all out .o output files and makefile.
 ## Workflow
 **Feature Branch** workflow. https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow/
 
-1. Clone the project to your computer (in this case, from the master branch). 
+1 Clone the project to your computer (in this case, from the master branch). 
 
     `git clone https://github.com/MS50group3/MADLAB.git`
 
@@ -29,7 +29,7 @@ To check what's going on with your cloned repo at any time just run:
 
 At this point you should see something like 'on branch master' and 'up to date with origin/master'
 
-3. BRANCH the project. We're going to develop different features of our project on different branches, hence "feature branch" workflow.
+2 BRANCH the project. We're going to develop different features of our project on different branches, hence "feature branch" workflow.
 
 Create a new branch and switch to it, or switch to a pre-existing one other than the master if you have a good reason to. 
 
