@@ -13,3 +13,6 @@ Within the project directory we'll have four subdirectories: **src**, **gfx**, *
 **gfx, font, sound**: Store any resources we need (bitmaps, .ttf's etc..)
 
 The project directory also holds all out .o output files and makefile.
+
+## Workflow
+**Feature Branch** workflow. 
