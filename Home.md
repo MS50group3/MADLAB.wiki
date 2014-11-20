@@ -28,7 +28,7 @@ The main repository will be cloned to whatever directory you're currently access
 
 To check what's going on with your cloned repo at any time just run:
 
-    `git status`
+    git status
 
 At this point you should see something like 'on branch master' and 'up to date with origin/master'
 
@@ -39,11 +39,11 @@ Create a new branch and switch to it, or switch to a pre-existing one other than
 
 To create a new branch, in this case called 'world_engine' and automatically switch to it
 
-    `git checkout -b world_engine`
+    git checkout -b world_engine
 
 To switch to a branch that already exists
 
-    `git checkout world_engine`
+    git checkout world_engine
 
 ### Develop
 Once you've switched to a relevant branch, you're safe to start committing and pushing any changes you want to make. You won't be able to mess up any code being written on another branch by someone else - but be careful if there are more than one of you using any one branch -> you'll have to try and keep up to date on each other's work to avoid conflicts.
