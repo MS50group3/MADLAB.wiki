@@ -35,8 +35,8 @@ We're going to develop different features of our project on different branches, 
 
 Create a new branch and switch to it, or switch to a pre-existing one other than the master if you have a good reason to. 
 
-To create a new branch, in this case called 'world_engine' and automatically switch to it:
+To create a new branch, in this case called 'world_engine' and automatically switch to it
     `git checkout -b world_engine`
 
-To switch to a branch that already exists:
+To switch to a branch that already exists
     `git checkout world_engine`
