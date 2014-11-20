@@ -22,7 +22,7 @@ The project directory also holds all out .o output files and makefile.
 ### Clone it
 Clone the project to your computer (in this case, from the master branch). 
 
-    `git clone https://github.com/MS50group3/MADLAB.git`
+    git clone https://github.com/MS50group3/MADLAB.git
 
 The main repository will be cloned to whatever directory you're currently accessing at the time via the command line, for that reason I'd recommend creating a designated Git folder somewhere and cloning any and all repositories into it to keep things simple.
 
