@@ -36,7 +36,20 @@ We're going to develop different features of our project on different branches, 
 Create a new branch and switch to it, or switch to a pre-existing one other than the master if you have a good reason to. 
 
 To create a new branch, in this case called 'world_engine' and automatically switch to it
+
     `git checkout -b world_engine`
 
 To switch to a branch that already exists
+
     `git checkout world_engine`
+
+### Develop
+Once you've switched to a relevant branch, you're safe to start committing and pushing any changes you want to make. You won't be able to mess up any code being written on another branch by someone else - but be careful if there are more than one of you using any one branch -> you'll have to try and keep up to date on each other's work to avoid conflicts.
+
+### Commit, Push
+If you've reached a point in your work where you want to update what other people can see online you've got to "push it" back up from whence it came. To do that you "**stage the commit**", "**commit**", then "**push**".
+
+This is where being on a different branch is really important - in fact, you could have happily cloned the project, forgotten to switch away from the master branch straight away and changed a ton of stuff already without causing a single problem. But right before you push your new feature double check that you've switched to a feature/topic branch and that you're going to push your changes to there.
+
+### Merge
+We'll then periodically merge the different branches back into the master when we're happy with what's been developed.
