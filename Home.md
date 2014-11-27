@@ -8,16 +8,11 @@ MADLAB is an action role-playing game designed to encourage young people to expl
 * [Git Workflow](#workflow--git-crash-course)
 
 ##  Code Management
-It's going to be horribly important to keep our code organised consistently. 
 
-Whenever each of us sets off on the development of a new feature, the first thing we're likely to want to do is start poking around the existing body of code without getting completely disoriented.
-
-### The proposal:
-
-Within the project directory we'll have four subdirectories: **src**, **gfx**, **font**, **sound**.
+Within the project directory there are four primary subdirectories: **src**, **gfx**, **font**, **sound**.
 
 **src**: Stores all our .c and .h files  
-**gfx, font, sound**: Store any resources we need (bitmaps, .ttf's etc..)
+**gfx, font, sound**: Store any resources we need (bitmaps, .ttf's, .wav etc..)
 
 The project directory also holds all out .o output files and makefile.
 
@@ -30,8 +25,6 @@ The project directory also holds all out .o output files and makefile.
 Clone the project to your computer (in this case, from the master branch). 
 
     git clone https://github.com/MS50group3/MADLAB.git
-
-The main repository will be cloned to whatever directory you're currently accessing at the time via the command line, for that reason I'd recommend creating a designated Git folder somewhere and cloning any and all repositories into it to keep things simple.
 
 To check what's going on with your cloned repo at any time just run:
 
@@ -58,7 +51,7 @@ Once you've switched to a relevant branch, you're safe to start committing and p
 ### Commit, Push
 If you've reached a point in your work where you want to update what other people can see online you've got to "push it" back up from whence it came. To do that you "**stage the commit**", "**commit**", then "**push**".
 
-This is where being on a different branch is really important - in fact, you could have happily cloned the project, forgotten to switch away from the master branch straight away and changed a ton of stuff already without causing a single problem. But right before you push your new feature double check that you've switched to a feature/topic branch and that you're going to push your changes to there.
+This is where being on a different branch is really important - right before you push your new feature double check that you've switched to a feature/topic branch and that you're going to push your changes to there as opposed to master.
 
 ### Merge
 We'll then periodically merge the different branches back into the master when we're happy with what's been developed.
