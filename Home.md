@@ -1,4 +1,4 @@
-Welcome to the MADLAB wiki!
+Welcome to the MADLAB wiki! This wiki is curated by the development team and will eventually (after release) serve as a comprehensive documentation of the game's inner workings, open to anyone who wants to contribute.
 
 ## Introduction
 
