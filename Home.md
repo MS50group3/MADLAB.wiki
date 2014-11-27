@@ -56,7 +56,3 @@ This is where being on a different branch is really important - right before you
 ### Merge
 We'll then periodically merge the different branches back into the master when we're happy with what's been developed.
 
-
-# Sprite Sheets
-
-This is how to use sprite sheets.
