@@ -5,7 +5,7 @@ Welcome to the MADLAB wiki! This wiki is curated by the development team and wil
 MADLAB is an action role-playing game designed to encourage young people to explore computer science. The game encourages experimentation and exploration by refraining from prescriptive tutorials or direct instruction, while introducing the player to basic programming concepts such as variables and conditions. A graphical level editor is under construction, envisioned to act as the first port of call for any player wanting to contribute their own levels to the game.
 
 * [Code Management](#code-management)
-* [Git Workflow](#workflow--git-crash-course)
+* [Git Workflow](#git-workflow)
 
 ##  Code Management
 
@@ -16,7 +16,7 @@ Within the project directory there are four primary subdirectories: **src**, **g
 
 The project directory also holds all out .o output files and makefile.
 
-## Git
+## Git Workflow
 **Feature Branch** workflow. https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow/
 
 (Really good) Git documentation: http://git-scm.com/doc
