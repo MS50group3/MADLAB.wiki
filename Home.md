@@ -1,5 +1,9 @@
 Welcome to the MADLAB wiki!
 
+[Code Management](#code-management)
+
+
+
 ##  Code Management
 It's going to be horribly important to keep our code organised consistently. 
 
