@@ -1,6 +1,7 @@
 Welcome to the MADLAB wiki!
 
-[Code Management](#code-management)
+* [Code Management](#code-management)
+* [Git Workflow](#workflow--git-crash-course)
 
 
 
