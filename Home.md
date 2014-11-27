@@ -1,9 +1,11 @@
 Welcome to the MADLAB wiki!
 
+## Introduction
+
+MADLAB is an action role-playing game designed to encourage young people to explore computer science. The game encourages experimentation and exploration by refraining from prescriptive tutorials or direct instruction, while introducing the player to basic programming concepts such as variables and conditions. A graphical level editor is under construction, envisioned to act as the first port of call for any player wanting to contribute their own levels to the game.
+
 * [Code Management](#code-management)
 * [Git Workflow](#workflow--git-crash-course)
-
-
 
 ##  Code Management
 It's going to be horribly important to keep our code organised consistently. 
