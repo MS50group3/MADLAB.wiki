@@ -1,7 +1,7 @@
 ## Mac Users
 The easiest way to do this is by installing Homebrew and install SDL2 through that.
 How to install Homebrew: 
-Open up the terminal (Search “Terminal” in Spotlight search - shortcut command+spacebar)
+Open up the terminal (Search “Terminal” in Spotlight search - shortcut command ⌘ +spacebar)
 
 Paste this: 
 
