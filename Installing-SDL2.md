@@ -17,3 +17,11 @@ After the install has finished, type
 Push enter. This will install SDL2 libraries
 
 ## Linux Users
+
+The easiest way to install SDL2 on linux is via the terminal, and using one of the readily available package managers for various platforms.
+
+For example, on Debian Linux:
+
+`sudo apt-get install libsdl2-dev`
+
+to install the development package.
